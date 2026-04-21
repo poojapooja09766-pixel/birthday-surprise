@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Smile Surprise 😊</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #fff1eb, #ace0f9);
+  text-align: center;
+  overflow: hidden;
+}
+
+/* CARD */
+.card {
+  margin-top: 80px;
+  background: white;
+  width: 80%;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* IMAGE */
+.gift {
+  width: 250px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  opacity: 0;
+  transform: scale(0.8);
+  animation: fadeIn 1s forwards;
+}
+
+/* TEXT */
+p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+  animation-delay: 1.2s;
+}
+
+/* BUTTON */
+button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  background: purple;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+  animation-delay: 2.2s;
+}
+
+/* SURPRISE TEXT */
+#surprise {
+  display: none;
+  margin-top: 20px;
+  font-size: 20px;
+  color: #e91e63;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <!-- IMAGE FIRST -->
+  <img src="sp.jpg" class="gift">
+
+  <!-- TEXT SECOND -->
+  <p>
+    “Surprise unlock aagbeku andre…<br>
+    swalpa smile maadi first.....😁🙈”
+  </p>
+
+  <!-- BUTTON LAST -->
+  <button onclick="gonext()">Next 👉</button>
+
+</div>
+
+<script>
+function gonext() {
+  window.location.href = "page3.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Birthday Surprise ðŸŽ</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f6efe7;
+  overflow-x: hidden;
+}
+
+/* FALLING HEARTS & FLOWERS */
+.falling {
+  position: fixed;
+  top: -50px;
+  font-size: 30px;
+  pointer-events: none;
+  animation: fall linear infinite;
+  z-index: 1;   /* ✅ behind */
+  will-change: transform;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-100px);
+    opacity: 1;
+  }
+
+  90% {
+    opacity: 1;   /* keep visible almost till bottom */
+  }
+
+  100% {
+    transform: translateY(110vh);
+    opacity: 0;   /* fade only at the VERY end */
+  }
+}
+
+
+/* CENTER CARD */
+.card {
+  width: 420px;
+  margin: 60px auto;
+  background: #f3f3f3;
+  padding: 40px;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+  position: relative;
+  z-index: 10;
+}
+
+/* GIFT ICON */
+.gift {
+  width: 430px;
+  margin-bottom: 20px;
+}
+
+/* HELLO TEXT */
+h1 {
+  font-size: 35px;
+  color: #6b4f3b;
+  margin: 10px 0;
+}
+
+/* TEXT */
+p {
+  font-size: 16px;
+  color: #6b4f3b;
+  line-height: 1.6;
+}
+
+/* BUTTON */
+button {
+  margin-top: 25px;
+  padding: 15px 35px;
+  border-radius: 30px;
+  border: none;
+  font-size: 18px;
+  background-color: #f48b6b;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ff6f4f;
+}
+
+/* FOOT TEXT */
+.small {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #999;
+}
+</style>
+</head>
+
+<body>
+
+<script>
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("falling");
+  heart.innerHTML = "🫶";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (3 + Math.random() * 5) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 8000);
+}
+
+// continuously create hearts
+setInterval(createHeart, 200);
+</script>
+
+<!-- CENTER CARD -->
+<div class="card">
+
+  <img src="rose.jpg" class="gift">
+
+  <h1>Hello Chitte avre 🦋💗</h1>
+
+  <p>
+    Heyy 🙋‍♀️<br>
+    Special person goskara special surprise...<br>
+    Here it is!
+  </p>
+
+  <button onclick="nextPage()">Click here 🎇</button>
+
+  <div class="small">Go ahead, you deserve it 👍</div>
+
+</div>
+
+<script>
+function nextPage() {
+  window.location.href = "page2.html";
+}
+</script>
+
+</body>
+</html>
